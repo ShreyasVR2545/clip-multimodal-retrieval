@@ -1,0 +1,26 @@
+# Data & outputs
+data_cache/
+outputs/
+*.npy
+*.pkl
+*.index
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+venv/
